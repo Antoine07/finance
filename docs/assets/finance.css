@@ -1,0 +1,23 @@
+.home-path-section .pratique { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.home-path-section .bilan { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.flow-symbol { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.effectif {
+  background: var(--soft);
+  border-radius: 14px;
+  padding: 18px 22px;
+}
+.effectif label { display: block; font-weight: 650; }
+.effectif input { width: 100%; accent-color: var(--green); margin: 18px 0; }
+.effectif p { margin: 0 !important; }
+body:not(.enhanced) .interactif { display: none; }
+body:not(.enhanced) .slide-card + .slide-card { margin-top: 20px; }
+@media (max-width: 800px) {
+  body:not(.enhanced) .sidebar { display: block; }
+}
+@media (max-width: 660px) {
+  .home-path-section .path-grid { grid-template-columns: 1fr; }
+  .flow-step { gap: 10px; }
+}
+@media print {
+  .effectif { display: none; }
+}

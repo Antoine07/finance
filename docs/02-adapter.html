@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f2">
+  <title>Adapter un exercice · Le labo finance</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/slides.css">
+  <link rel="stylesheet" href="assets/finance.css">
+  <script src="assets/cours.js" defer></script>
+</head>
+<body class="deck-page">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">f.</span> Le labo finance</a>
+  <nav class="header-actions" aria-label="Navigation principale">
+    <a class="back-link" href="index.html#parcours">Le parcours</a>
+    <a class="back-link" href="assets/programme.pdf">Programme PDF ↗</a>
+  </nav>
+</header>
+<main class="learning-main" id="contenu">
+<div class="page-heading"><div><p class="eyebrow">Jour 02 · Mardi 15 décembre 2026 · 7 heures</p>
+<h1>Adapter un exercice</h1><p>Faire découvrir le seuil de rentabilité et ajuster la consigne aux réponses du groupe.</p></div><span class="chapter-count">5 étapes</span></div>
+<div class="deck-toolbar interactif">
+  <div class="mode-switch" role="group" aria-label="Mode d’affichage">
+    <button id="mode-slides" aria-pressed="true">Diaporama</button><button id="mode-reading" aria-pressed="false">Lecture continue</button>
+  </div>
+  <div class="toolbar-actions"><button class="text-button" id="print">Imprimer / PDF ↗</button>
+    <button class="text-button mobile-only" id="toggle-outline" aria-expanded="false" aria-controls="outline">Sommaire ☰</button></div>
+</div>
+<div class="progress-line interactif"><span id="position" role="status"></span><span id="progress-label"></span></div>
+<progress class="interactif" id="progress" max="5" value="1" aria-label="Progression de la journée"></progress>
+<div class="learning-layout">
+  <aside class="sidebar" id="outline"><p class="sidebar-title">DANS CETTE JOURNÉE</p>
+    <nav class="slide-list" aria-label="Sommaire de la journée"><a href="#1" class="slide-link" data-slide-link="1"><small>01</small><span>Partir d’une prévision</span></a>
+<a href="#2" class="slide-link" data-slide-link="2"><small>02</small><span>Combien de places faut-il vendre ?</span></a>
+<a href="#3" class="slide-link" data-slide-link="3"><small>03</small><span>Faire varier l’effectif</span></a>
+<a href="#4" class="slide-link" data-slide-link="4"><small>04</small><span>Aider deux binômes différemment</span></a>
+<a href="#5" class="slide-link" data-slide-link="5"><small>05</small><span>Vérifier l’effet de son adaptation</span></a></nav>
+    <p class="keyboard-note interactif">Parcourir avec <kbd>←</kbd> et <kbd>→</kbd>.</p>
+  </aside>
+  <div class="content-column"><div id="slides">
+<article class="slide-card" id="1" tabindex="-1" aria-labelledby="titre-1">
+<p class="question-kicker">Réactivation <span class="pill">01 / 05</span></p>
+<div class="prose"><h2 id="titre-1">Partir d’une prévision</h2>
+<p>Ressortez une réponse recueillie hier. Faites prédire ce qui se passerait si l’effectif passait de 8 à 12. Demandez aux participants s’ils s’attendent à une perte, à un équilibre ou à un gain, puis recueillez leurs justifications avant de calculer.</p>
+<p>Votre objectif du jour est de faire construire une méthode et de préparer une aide pour les personnes qui confondent encore recettes et résultat.</p>
+<h3>Déroulé proposé · 7 heures</h3><div class="table-wrap"><table><thead><tr><th scope="col">Temps de travail</th><th scope="col">Durée</th></tr></thead><tbody><tr><td>Réactivation et choix des aides</td><td>1 h</td></tr><tr><td>Conception et essai de l’exercice</td><td>2 h</td></tr><tr><td>Animation accompagnée et adaptation en cours de séance</td><td>3 h</td></tr><tr><td>Débriefing séparé avec le référent</td><td>1 h</td></tr></tbody></table></div>
+</div>
+</article>
+<article class="slide-card" id="2" tabindex="-1" aria-labelledby="titre-2">
+<p class="question-kicker">Notion de finance <span class="pill">02 / 05</span></p>
+<div class="prose"><h2 id="titre-2">Combien de places faut-il vendre ?</h2>
+<p>Sur chaque inscription, il reste <strong>30 €</strong> après paiement du kit, soit 50 € − 20 €. C’est la marge sur coût variable par place. Elle contribue d’abord à couvrir les 360 € de salle.</p>
+<blockquote><p>Résultat de la séance = (50 € − 20 €) × nombre d’inscrits − 360 €.</p></blockquote>
+<p>À 11 inscrits, la marge totale atteint 330 € et il manque 30 €. À 12, la marge atteint 360 € et le résultat vaut zéro. Le <strong>seuil de rentabilité</strong> est ici de 12 places, soit 600 € de chiffre d’affaires. La treizième place dégage les premiers 30 € de bénéfice.</p>
+<p>Quand la division ne donne pas un entier, il faut arrondir au nombre de places supérieur pour couvrir les charges, à condition que la marge par place soit positive.</p>
+</div>
+</article>
+<article class="slide-card" id="3" tabindex="-1" aria-labelledby="titre-3">
+<p class="question-kicker">Expérimentation <span class="pill">03 / 05</span></p>
+<div class="prose"><h2 id="titre-3">Faire varier l’effectif</h2>
+<p>Avant de déplacer le curseur, prévoyez le résultat pour 16 inscrits. Expliquez à votre binôme comment retrouver le montant en partant du seuil.</p>
+<div class="effectif" hidden>
+<label for="effectif">Nombre d’inscrits · <output id="inscrits" for="effectif">12</output></label>
+<input id="effectif" type="range" min="0" max="24" value="12" step="1">
+<p id="simulation" aria-live="polite"></p>
+</div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Inscrits</th><th scope="col">Recettes</th><th scope="col">Charges totales</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>8</td><td>400 €</td><td>520 €</td><td>−120 €</td></tr><tr><td>12</td><td>600 €</td><td>600 €</td><td>0 €</td></tr><tr><td>16</td><td>800 €</td><td>680 €</td><td>120 €</td></tr></tbody></table></div>
+<p>De 12 à 16 inscrits, quatre places ajoutent chacune 30 € au résultat. Demandez au groupe pourquoi le résultat n’augmente que de 120 € alors que les recettes augmentent de 200 €.</p>
+</div>
+</article>
+<article class="slide-card" id="4" tabindex="-1" aria-labelledby="titre-4">
+<p class="question-kicker">Atelier accompagné <span class="pill">04 / 05</span></p>
+<div class="prose"><h2 id="titre-4">Aider deux binômes différemment</h2>
+<p>Donnez à chaque binôme la même mission. « La salle coûte finalement 390 €. Le prix et le kit restent identiques. Déterminez le premier effectif qui couvre les charges et prouvez-le. » Écoutez la première ligne de leur calcul.</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Ce que vous observez</th><th scope="col">Intervention à essayer</th></tr></thead><tbody><tr><td>Le binôme divise 390 par 50.</td><td>Faites dessiner un billet de 50 € et retirer les 20 € du kit. Quel montant reste pour payer la salle ?</td></tr><tr><td>Le binôme trouve un effectif sans le justifier.</td><td>Faites tester cet effectif et l’effectif immédiatement inférieur.</td></tr><tr><td>Le binôme a déjà justifié sa réponse.</td><td>Passez le coût de la salle à 400 €. Demandez comment traiter une fraction de place.</td></tr></tbody></table></div><details><summary>Vérifier les deux variantes</summary><p>Pour 390 €, il faut 13 places. À 12, il manque 30 €. Pour 400 €, 13 places laissent un déficit de 10 € et 14 places un excédent de 20 €. Il faut donc 14 inscriptions.</p></details>
+</div>
+</article>
+<article class="slide-card" id="5" tabindex="-1" aria-labelledby="titre-5">
+<p class="question-kicker">Débriefing <span class="pill">05 / 05</span></p>
+<div class="prose"><h2 id="titre-5">Vérifier l’effet de son adaptation</h2>
+<p>Hors de la mise en situation, comparez deux productions anonymisées du même binôme, avant et après votre aide. Soulignez l’étape que le binôme a modifiée et demandez au référent à quel moment vous lui avez rendu la parole.</p>
+<p>Si l’aide a fourni le calcul complet, la copie corrigée renseigne peu sur l’autonomie. Préparez pour demain une situation avec de nouvelles valeurs, sans indice au premier essai.</p>
+<blockquote><p>Trace à conserver pour le rapport · consigne initiale, difficulté observée, aide donnée, réponse après l’aide et point restant à vérifier.</p></blockquote>
+</div><div class="chapter-end"><a class="button primary" href="03-evaluer.html">Jour 3 · Évaluer les acquis →</a></div>
+</article>
+  </div>
+  <nav class="card-controls interactif" aria-label="Navigation des étapes">
+    <button class="button" id="previous">← Précédente</button><span class="page-number" id="page-number"></span><button class="button primary" id="next">Suivante →</button>
+  </nav></div>
+</div></main>
+<footer class="site-footer"><span>L’Arbre à Hélices · Formation en situation de travail</span><a href="index.html">Le labo finance</a></footer>
+</body>
+</html>
